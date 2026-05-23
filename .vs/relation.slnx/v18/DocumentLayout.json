@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\11151\\Documents\\LiSanShuXue_Test\\relation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C4FA97-0D93-46DF-AC06-809A9B941776}|relation\\relation.vcxproj|C:\\Users\\11151\\Documents\\LiSanShuXue_Test\\relation\\relation\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A3C4FA97-0D93-46DF-AC06-809A9B941776}|relation\\relation.vcxproj|solutionrelative:relation\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileName.cpp",
+              "DocumentMoniker": "C:\\Users\\11151\\Documents\\LiSanShuXue_Test\\relation\\relation\\FileName.cpp",
+              "RelativeDocumentMoniker": "relation\\FileName.cpp",
+              "ToolTip": "C:\\Users\\11151\\Documents\\LiSanShuXue_Test\\relation\\relation\\FileName.cpp",
+              "RelativeToolTip": "relation\\FileName.cpp",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAuwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-01T14:58:31.03Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
